@@ -1,7 +1,7 @@
 Welcome to the officestocks wiki!
 
 
-log:
+LOG:
 
 v1.0 
 
@@ -12,6 +12,9 @@ v1.0
 下载地址：
 https://github.com/wangz/officestocks/tree/master/release-windows
 
+***
+
+软件简介：
 
 主要查看大盘指数变化，看程序效果：
 
