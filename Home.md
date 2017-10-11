@@ -9,6 +9,9 @@ v1.0
 
 增加输入查询股票的代码功能，只能查6位股票代码，如果查指数，则输入前面的字符，例如sh000001代表上证指数
 
+效果图：
+
+
 下载地址：
 https://github.com/wangz/officestocks/raw/master/release-windows/oss-v1.0.rar
 
